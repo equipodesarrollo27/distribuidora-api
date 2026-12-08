@@ -1,0 +1,29 @@
+# Compilados y Java
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Entorno y Secretos (NUNCA subir claves ni certificados ARCA)
+.env
+.env.*
+*.crt
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Logs y OS
+logs/
+*.log
+.DS_Store
+Thumbs.db
